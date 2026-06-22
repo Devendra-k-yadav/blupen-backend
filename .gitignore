@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.development
+.env.test
+.env.vault
+.env.production
+firebaseToken.json
+firbasetoken1.json
